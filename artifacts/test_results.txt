@@ -1,0 +1,3 @@
+...........                                                              [100%]
+11 passed in 1.21s
+UI: Chromium isolated HTML with TestClient bridge; DNS example and history displayed.
